@@ -23,3 +23,13 @@ initialisation
 
 - char p[] = "ouold"
 - char p[] = { 'p', ... '\0' }
+
+## C preprocessor
+
+`#include <filename>` replaced by contents of `filename`
+
+`#define name replacement`
+
+`#define name(ARG) replacement` macros can have args
+
+`#define name(expr) #expr` expr becomes quoted string "expr"

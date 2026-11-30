@@ -12,6 +12,11 @@ new tools:
 
 #define BUF_SIZE 10
 
+#define forever for (;;)
+
+// macros can have args
+#define max(A, B) ((A) > (B) ? (A) : (B))
+
 int readline(char buf[])
 {
   int c, i;
@@ -30,9 +35,10 @@ int readline(char buf[])
 int get_null_index(char buf[])
 {
   int i;
-  for (i = 0; i < BUF_SIZE; i++)
+  forever
   {
-    if (buf[i] == '\0')
+    i++;
+    if (buf[i] == '\0' || i >= BUF_SIZE)
     {
       return i;
     }
