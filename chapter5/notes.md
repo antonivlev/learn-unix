@@ -1,1 +1,26 @@
 # Pointers and arrays
+
+```c
+// has to return two things
+// output and EOF
+getint(* int) ---> EOF or 0
+```
+
+## arrays
+
+```c
+int a[10]
+```
+
+`a` is the _address_ of first memory cell
+`a` is 0x161234
+`a[0]` is `*a` is the _content_ of first memory cell
+
+note: 'a' is not a variable. 'a++' is illegal. But:
+
+```c
+int strlen(char *p) {
+  p++; // this is ok, because 'p' is a private copy of the pointer.
+       // p is a variable.
+}
+```

@@ -2,7 +2,7 @@
 
 int main()
 {
-  int arr[30];
+  int arr[30] = {42, 43, 44};
 
   int a = 1;
   int b = 2;
@@ -14,6 +14,6 @@ int main()
   int x = 1 [p];
 
   // printf("%d, %p\n", x, p);
-  printf("%lu\n", sizeof(arr));
+  printf("%d\n", arr[0]);
   // printf("%lu\n", sizeof(p));
 }
