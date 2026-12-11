@@ -24,3 +24,24 @@ int strlen(char *p) {
        // p is a variable.
 }
 ```
+
+## pointer arithmetic
+
+```c
+char *p_char;
+int *p_int;
+```
+
+### pointer data type matters:
+
+`p_char + 1` adds 1 byte (length of char) to address
+`p_int + 1` adds 4 bytes (length of int) to address
+
+## Strings?
+
+```c
+char msg[] = "a message";
+char *pmsg = "a message";
+```
+
+what's the difference?
