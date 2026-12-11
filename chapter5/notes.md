@@ -40,8 +40,9 @@ int *p_int;
 ## Strings?
 
 ```c
+// eq to: {'a', ' ', 'm', ... '\0'}, initilised as an array
 char msg[] = "a message";
+
+// pointer to read only memory, so any writes would fail
 char *pmsg = "a message";
 ```
-
-what's the difference?
