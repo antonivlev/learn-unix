@@ -39,10 +39,22 @@ int *p_int;
 
 ## Strings?
 
+Normal vs read-only memory:
+
 ```c
 // eq to: {'a', ' ', 'm', ... '\0'}, initilised as an array
 char msg[] = "a message";
 
 // pointer to read only memory, so any writes would fail
 char *pmsg = "a message";
+```
+
+Copying
+
+```c
+char a[] = "here";
+char b[];
+
+// copies pointer only, not real copy
+b = a;
 ```
