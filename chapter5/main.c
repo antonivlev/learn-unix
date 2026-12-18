@@ -30,20 +30,34 @@ void string_cat(char *p, char *s)
   }
 }
 
+void check_memory(char *s)
+{
+  int i;
+  s -= 20;
+  for (i = 0; i < 40; i++, s++)
+  {
+    printf("%p: '%c', %d\n", s, *s, *s);
+  }
+}
+
 int main()
 {
-  // char msg[] = "a message";
-  // char msg2[] = "";
+  char msg[] = "a message";
+  char msg2[] = "something else";
+
+  printf("", msg2);
+
+  check_memory(msg);
 
   // printf("msg: '%s', msg2: '%s'\n", msg, msg2);
   // strcopy(msg, msg2);
   // printf("msg: '%s', msg2: '%s'\n", msg, msg2);
 
-  char prefix[] = "goodxxxx";
-  char suffix[] = " day";
-  string_cat(prefix, suffix);
+  // char prefix[] = "goodxxxx";
+  // char suffix[] = " day";
+  // string_cat(prefix, suffix);
 
-  printf("result: '%s'\n", prefix);
+  // printf("result: '%s'\n", prefix);
 }
 
 /*
