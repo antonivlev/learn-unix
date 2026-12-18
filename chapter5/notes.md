@@ -58,3 +58,18 @@ char b[];
 // copies pointer only, not real copy
 b = a;
 ```
+
+Recall chapter 2:
+
+```c
+p = 5;
+(++p) // is 5
+(p++) // is 6
+```
+
+if `p` points to top of stack
+
+```c
+*p++ = val // push val
+val = *--p // pop val
+```

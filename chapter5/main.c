@@ -8,14 +8,42 @@ void strcopy(char *s, char *d)
     i++;
 }
 
+// copies s to the end of p (p must be big enough)
+void string_cat(char *p, char *s)
+{
+  int len_s;
+  for (len_s = 0; *s != '\0'; s++, len_s++)
+    ;
+
+  while (*p != '\0')
+  {
+    p++;
+  }
+  p -= len_s;
+  s -= len_s;
+
+  while (*s != '\0')
+  {
+    *p = *s;
+    p++;
+    s++;
+  }
+}
+
 int main()
 {
-  char msg[] = "a message";
-  char msg2[] = "";
+  // char msg[] = "a message";
+  // char msg2[] = "";
 
-  printf("msg: '%s', msg2: '%s'\n", msg, msg2);
-  strcopy(msg, msg2);
-  printf("msg: '%s', msg2: '%s'\n", msg, msg2);
+  // printf("msg: '%s', msg2: '%s'\n", msg, msg2);
+  // strcopy(msg, msg2);
+  // printf("msg: '%s', msg2: '%s'\n", msg, msg2);
+
+  char prefix[] = "goodxxxx";
+  char suffix[] = " day";
+  string_cat(prefix, suffix);
+
+  printf("result: '%s'\n", prefix);
 }
 
 /*
