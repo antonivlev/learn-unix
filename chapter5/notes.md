@@ -73,3 +73,37 @@ if `p` points to top of stack
 *p++ = val // push val
 val = *--p // pop val
 ```
+
+## Pointers to pointers
+
+read lines, then print them out, sorted
+
+- keep an array of pointers to the lines
+- reorder that array as needed
+
+## multi-dim arrays
+
+```c
+int a[10][20]
+// [ ... ][ ... ]...
+// 10 blocks, 20 spaces each have been initialised
+
+int *a[10]
+// 10 pointers have been allocated, nothing has been initialised
+// can have different widths
+// a[n] can have any width
+```
+
+## command line args
+
+```c
+int main(int argc, char *argv[]) {
+  // ++argv to walk throgh args
+  // --argc to keep track of how many there are
+}
+```
+
+`argv` is argument vector: array of pointers to strings
+Linux convenstion: arg with `-` is optional, e.g. `find -x -n pattern`
+
+## pointers to functions
